@@ -9,6 +9,7 @@ namespace Orpheus\Publisher;
  * The Slug Generator class
  *
  * This class generate slug
+ * @package orpheus-webtools
  */
 class SlugGenerator {
 	

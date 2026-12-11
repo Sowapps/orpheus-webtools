@@ -11,6 +11,7 @@ use RuntimeException;
  * The email class
  *
  * This class is a tool to send mails
+ * @package orpheus-webtools
  */
 class Email {
 	

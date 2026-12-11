@@ -8,6 +8,7 @@ namespace Orpheus\WebTools\Controller;
 use Orpheus\Exception\UserException;
 use Orpheus\InputController\CliController\CliController;
 
+/** @package orpheus-webtools */
 abstract class AbstractOpenSslCliController extends CliController {
 	
 	public function checkSupport(): void {

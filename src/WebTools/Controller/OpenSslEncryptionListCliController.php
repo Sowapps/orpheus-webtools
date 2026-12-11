@@ -8,6 +8,7 @@ namespace Orpheus\WebTools\Controller;
 use Orpheus\InputController\CliController\CliRequest;
 use Orpheus\InputController\CliController\CliResponse;
 
+/** @package orpheus-webtools */
 class OpenSslEncryptionListCliController extends AbstractOpenSslCliController {
 	
 	/**

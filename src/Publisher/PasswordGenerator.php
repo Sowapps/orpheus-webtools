@@ -12,6 +12,7 @@ namespace Orpheus\Publisher;
  * 
  * @author Florent Hazard <contact@sowapps.com>
  *
+ * @package orpheus-webtools
  */
 class PasswordGenerator {
 	

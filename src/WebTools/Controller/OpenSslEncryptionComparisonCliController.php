@@ -9,6 +9,7 @@ use Orpheus\InputController\CliController\CliRequest;
 use Orpheus\InputController\CliController\CliResponse;
 use Throwable;
 
+/** @package orpheus-webtools */
 class OpenSslEncryptionComparisonCliController extends AbstractOpenSslCliController {
 	
 	/**

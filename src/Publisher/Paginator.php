@@ -19,6 +19,7 @@ use Traversable;
  * Tool to paginate result from query through multiple pages
  *
  * TODO This tool is outdated, it was not recently tested
+ * @package orpheus-webtools
  */
 class Paginator implements IteratorAggregate {
 	

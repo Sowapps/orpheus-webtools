@@ -15,6 +15,7 @@ use RuntimeException;
  *
  * @author Florent Hazard <contact@sowapps.com>
  *
+ * @package orpheus-webtools
  */
 class AppConfig {
 	

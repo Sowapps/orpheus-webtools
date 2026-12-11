@@ -10,6 +10,7 @@ use SplFileInfo;
 
 /**
  * Class representing a http uploaded file
+ * @package orpheus-webtools
  */
 class UploadedFile {
 	
